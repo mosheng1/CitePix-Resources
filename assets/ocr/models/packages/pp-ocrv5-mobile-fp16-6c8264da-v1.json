@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "model_id": "pp-ocrv5-mobile-fp16",
+  "package_version": "6c8264da-v1",
+  "engine_id": "ocr-rs-2.3.1-mnn-v1",
+  "source_revision": "6c8264da969d32babe5bd27d4be4f1b1ef9aca6a",
+  "ocr": {
+    "detector": "PP-OCRv5_mobile_det_fp16.mnn",
+    "recognizer": "PP-OCRv5_mobile_rec_fp16.mnn",
+    "charset": "ppocr_keys_v5.txt"
+  },
+  "files": {
+    "LICENSE.txt": {
+      "bytes": 11376,
+      "sha256": "3840c5c0c61c294264d2dd77b8777be6ddd90121ef4e0e64abcd22edea581d6e"
+    },
+    "MODEL-NOTICE.txt": {
+      "bytes": 457,
+      "sha256": "a5acbfef2dc73375edf701ce9edb5dc78daeb4d2a77a33f685991f666c907ae8"
+    },
+    "PP-OCRv5_mobile_det_fp16.mnn": {
+      "bytes": 2439100,
+      "sha256": "617b5228b101275594f96ebb6ae7662fd1618bcf8e84b0ffde1cf3b48e754951"
+    },
+    "PP-OCRv5_mobile_rec_fp16.mnn": {
+      "bytes": 8371960,
+      "sha256": "ff03e4204260325eabe9f4eae0ec8cc6b79b8a97a8e38a5292ba69cf02a689fc"
+    },
+    "ppocr_keys_v5.txt": {
+      "bytes": 74008,
+      "sha256": "f2ed6bb20a850ce4767fa9b4622d9b282985ab7f0ea8f8c11abd790ca6d2ff94"
+    }
+  },
+  "sources": [
+    {
+      "kind": "primary",
+      "url": "https://github.com/mosheng1/CitePix-Resources/releases/download/pp-ocrv5-mobile-fp16-6c8264da-v1/pp-ocrv5-mobile-fp16-6c8264da-v1.zip"
+    },
+    {
+      "kind": "gitee",
+      "url": "https://gitee.com/mk-mo-sheng/CitePix-Resources/releases/download/pp-ocrv5-mobile-fp16-6c8264da-v1/pp-ocrv5-mobile-fp16-6c8264da-v1.zip"
+    },
+    {
+      "kind": "backup",
+      "url": "https://huggingface.co/mosheng1/CitePix-Resources/resolve/main/assets/ocr/models/packages/pp-ocrv5-mobile-fp16-6c8264da-v1.zip"
+    }
+  ],
+  "archive": {
+    "filename": "pp-ocrv5-mobile-fp16-6c8264da-v1.zip",
+    "bytes": 8723873,
+    "sha256": "1a71485ec991f0a6780dacf3b92e18c42695fc7534815e7fecfe53d54d286a05"
+  }
+}
