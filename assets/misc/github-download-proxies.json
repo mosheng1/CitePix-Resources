@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "proxies": [
+    {
+      "name": "gh-proxy.com",
+      "url": "https://gh-proxy.com/"
+    },
+    {
+      "name": "gh-proxy.org",
+      "url": "https://gh-proxy.org/"
+    },
+    {
+      "name": "ghfast.top",
+      "url": "https://ghfast.top/"
+    }
+  ]
+}
